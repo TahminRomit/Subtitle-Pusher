@@ -43,6 +43,10 @@ No Visual Studio needed — it compiles with the C# compiler that comes with Win
 build.bat
 ```
 
+## Credits
+
+Built with coding assistance from Command Code (DeepSeek v4.1 Flash).
+
 ## License
 
 MIT — see [LICENSE](LICENSE).
